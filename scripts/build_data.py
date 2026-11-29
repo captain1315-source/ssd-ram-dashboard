@@ -35,6 +35,7 @@ QUOTES_XLSX = SRC / "단가현황.xlsx"
 RECEIPTS_CSV = SRC / "입고이력.csv"
 INBOX = SRC / "입력"
 MARKET_JSON = SRC / "market.json"
+OUTLOOK_JSON = SRC / "outlook.json"   # 내년 전망. 매주 덮어쓰는 market.json과 따로 두고 직접 고친다
 
 SPOT_ITEMS = {
     "DDR4 8Gb (1Gx8) 3200": "ddr4_spot",
@@ -437,8 +438,9 @@ def main():
 
     prices = read_prices(PRICE_XLSX)
     market = json.loads(MARKET_JSON.read_text(encoding="utf-8")) if MARKET_JSON.exists() else None
+    outlook = json.loads(OUTLOOK_JSON.read_text(encoding="utf-8")) if OUTLOOK_JSON.exists() else None
     data = {"prices": prices, "inventory": inventory,
-            "purchase": build_purchase(all_receipts, cfg, codes, base), "market": market}
+            "purchase": build_purchase(all_receipts, cfg, codes, base), "market": market, "outlook": outlook}
     text = json.dumps(data, ensure_ascii=False, indent=1)
 
     OUT.parent.mkdir(exist_ok=True)

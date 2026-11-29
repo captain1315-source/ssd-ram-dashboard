@@ -177,6 +177,8 @@ details.tv th { position: sticky; top: 0; }
 #quoteTable td.best { font-weight: 800; color: var(--primary); }
 
 /* 시장 동향 */
+.outlook-sum { margin: 0; padding: 12px 14px; }
+.outlook-sub { margin: 0; padding: 12px 14px 6px; font-size: 13px; font-weight: 700; color: var(--sub); border-top: 1px solid var(--border); }
 .trend-list { list-style: none; margin: 0; padding: 0; }
 .trend-list li { display: flex; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--border); }
 .trend-list li:last-child { border-bottom: 0; }
@@ -791,11 +793,25 @@ function drawQuotes() {
 }
 
 /* ---------- 시장 동향 ---------- */
+// 내년 전망 카드 (원본/outlook.json)
+function outlookHtml(O) {
+  if (!O) return '';
+  const link = s => s ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : '';
+  return `<div class="card"><div class="card-head"><h2><i class="fa-solid fa-binoculars"></i>2027년 전망</h2><div class="meta">${esc(O.updated)} 기준 · 전 분기 대비</div></div>
+    <p class="outlook-sum">${rich(O.summary)}</p>
+    <div class="scroll">${table(['구분', ...O.columns.map(esc), '출처'],
+      O.forecasts.map(f => [`<strong>${esc(f.name)}</strong>`, ...f.values.map(esc), link(f.source)]), [0, O.columns.length + 1])}</div>
+    <ul class="trend-list">${O.notes.map(n => `<li><span class="badge b-slate">${esc(n.kind)}</span><div>${rich(n.text)}<div class="src">${n.sources.map(link).join(' · ')}</div></div></li>`).join('')}</ul>
+    <p class="outlook-sub">DDR4 eTT 시나리오 (올해 시세로 당사 추정, 확률 없음)</p>
+    <div class="scroll">${table(['시나리오', 'eTT 칩 1개', '조건'],
+      O.scenarios.map(x => [`<strong>${esc(x.name)}</strong>`, esc(x.ett), esc(x.condition)]), [0, 2])}</div></div>`;
+}
+
 function renderTrend() {
   const M = DATA.market, el = $('p-trend');
   if (!M) { el.innerHTML = '<div class="card"><div class="card-body caption" style="margin:0">시장 동향 데이터가 없습니다.</div></div>'; return; }
   const src = it => (it.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ');
-  el.innerHTML = M.sections.map(sec => `<div class="card">
+  el.innerHTML = outlookHtml(DATA.outlook) + M.sections.map(sec => `<div class="card">
       <div class="card-head"><h2><i class="fa-solid fa-earth-asia"></i>${esc(sec.title)}</h2><div class="meta">${esc(M.week)} · ${M.updated} 리서치</div></div>
       <ul class="trend-list">${sec.items.map(it => `<li><span class="badge ${KIND_BADGE[it.kind] || 'b-slate'}">${esc(it.kind)}</span>
         <div>${rich(it.text)}${src(it) ? `<div class="src">${src(it)}</div>` : ''}</div></li>`).join('')}</ul></div>`).join('') +
