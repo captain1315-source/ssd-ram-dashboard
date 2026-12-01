@@ -1050,6 +1050,12 @@
     "avg": 42.43,
     "high": 73.5,
     "low": 24
+   },
+   {
+    "d": "2026-12-01",
+    "avg": 42.11,
+    "high": 73,
+    "low": 24
    }
   ],
   "ett_spot": [
@@ -1778,6 +1784,12 @@
     "avg": 5.29,
     "high": 5.5,
     "low": 5
+   },
+   {
+    "d": "2026-12-01",
+    "avg": 5.26,
+    "high": 5.5,
+    "low": 5
    }
   ],
   "ddr5_spot": [
@@ -2242,6 +2254,12 @@
     "avg": 60,
     "high": 71,
     "low": 44.5
+   },
+   {
+    "d": "2026-12-01",
+    "avg": 59.77,
+    "high": 71,
+    "low": 44
    }
   ],
   "ddr5_ett_spot": [
@@ -2385,6 +2403,12 @@
    },
    {
     "d": "2026-11-30",
+    "avg": 30.95,
+    "high": 32,
+    "low": 30.6
+   },
+   {
+    "d": "2026-12-01",
     "avg": 30.95,
     "high": 32,
     "low": 30.6
@@ -2873,6 +2897,13 @@
     "high": 151,
     "low": 132,
     "src": "TrendForce DRAM Contract Price (2H Sep), trendforce.com 공개 표 자동 수집"
+   },
+   {
+    "d": "2026-10-30",
+    "avg": 170,
+    "high": 175,
+    "low": 160,
+    "src": "TrendForce DRAM Contract Price (2H Oct), trendforce.com 공개 표 자동 수집"
    }
   ],
   "ddr5_contract": [
@@ -2959,17 +2990,24 @@
     "high": 141,
     "low": 118,
     "src": "TrendForce DRAM Contract Price (2H Sep), trendforce.com 공개 표 자동 수집"
+   },
+   {
+    "d": "2026-10-30",
+    "avg": 165,
+    "high": 175,
+    "low": 160,
+    "src": "TrendForce DRAM Contract Price (2H Oct), trendforce.com 공개 표 자동 수집"
    }
   ]
  },
  "inventory": {
   "base_month": "2026-12",
   "as_of": "2026-12-01",
-  "computed_at": "2026-12-01 12:53",
+  "computed_at": "2026-12-01 16:05",
   "uploads": {
    "기초재고": "2026-12-01 08:00",
-   "입고_RAW": "2026-12-01 12:51",
-   "발주_RAW": "2026-12-01 12:50"
+   "입고_RAW": "2026-12-01 16:02",
+   "발주_RAW": "2026-12-01 16:02"
   },
   "months": [
    "12월말",
