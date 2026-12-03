@@ -3026,12 +3026,12 @@
  },
  "inventory": {
   "base_month": "2026-12",
-  "as_of": "2026-12-02",
-  "computed_at": "2026-12-02 16:04",
+  "as_of": "2026-12-03",
+  "computed_at": "2026-12-03 08:14",
   "uploads": {
    "기초재고": "2026-12-01 08:00",
-   "입고_RAW": "2026-12-02 16:01",
-   "발주_RAW": "2026-12-02 16:00"
+   "입고_RAW": "2026-12-03 08:11",
+   "발주_RAW": "2026-12-03 08:10"
   },
   "months": [
    "12월말",
@@ -4222,7 +4222,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
    ],
    "rows": [
     {
@@ -4241,7 +4242,8 @@
       31.5,
       null,
       null,
-      29
+      29,
+      null
      ]
     },
     {
@@ -4256,6 +4258,7 @@
       null,
       36,
       30,
+      null,
       null,
       null,
       null,
@@ -4279,7 +4282,8 @@
       30,
       null,
       31,
-      27.5
+      27.5,
+      null
      ]
     },
     {
@@ -4293,6 +4297,7 @@
       39,
       null,
       38.5,
+      null,
       null,
       null,
       null,
@@ -4317,6 +4322,7 @@
       38.5,
       25,
       22,
+      null,
       null
      ]
     },
@@ -4333,6 +4339,7 @@
       null,
       null,
       39.22,
+      null,
       null,
       null,
       null,
@@ -4355,7 +4362,8 @@
       40.5,
       null,
       null,
-      46
+      46,
+      null
      ]
     },
     {
@@ -4370,6 +4378,7 @@
       null,
       81,
       50,
+      null,
       null,
       null,
       null,
@@ -4393,7 +4402,8 @@
       null,
       null,
       53,
-      48.5
+      48.5,
+      null
      ]
     },
     {
@@ -4407,6 +4417,7 @@
       78,
       null,
       63.6,
+      null,
       null,
       null,
       null,
@@ -4431,6 +4442,7 @@
       52,
       47.5,
       38.5,
+      null,
       null
      ]
     },
@@ -4450,6 +4462,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4469,7 +4482,8 @@
       null,
       null,
       null,
-      86
+      86,
+      null
      ]
     },
     {
@@ -4488,7 +4502,8 @@
       null,
       null,
       null,
-      93.5
+      93.5,
+      null
      ]
     },
     {
@@ -4507,6 +4522,7 @@
       null,
       null,
       122,
+      null,
       null
      ]
     },
@@ -4523,6 +4539,7 @@
       null,
       null,
       110,
+      null,
       null,
       null,
       null,
@@ -4545,6 +4562,7 @@
       null,
       null,
       125,
+      null,
       null
      ]
     },
@@ -4564,6 +4582,7 @@
       null,
       null,
       225,
+      null,
       null
      ]
     },
@@ -4583,6 +4602,7 @@
       21.74,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4595,6 +4615,7 @@
       null,
       null,
       45.5,
+      null,
       null,
       null,
       null,
@@ -4621,6 +4642,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4640,6 +4662,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4653,6 +4676,7 @@
       null,
       66,
       70,
+      null,
       null,
       null,
       null,
@@ -4678,7 +4702,8 @@
       null,
       null,
       null,
-      null
+      null,
+      40.4
      ]
     },
     {
@@ -4692,6 +4717,7 @@
       39.7,
       null,
       39.7,
+      null,
       null,
       null,
       null,
@@ -4716,6 +4742,7 @@
       39.86,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4731,6 +4758,7 @@
       null,
       null,
       107,
+      null,
       null,
       null,
       null,
@@ -4754,6 +4782,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4766,6 +4795,7 @@
       null,
       null,
       98,
+      null,
       null,
       null,
       null,
@@ -4792,7 +4822,8 @@
       null,
       null,
       null,
-      null
+      null,
+      69.5
      ]
     },
     {
@@ -4806,6 +4837,7 @@
       62.4,
       null,
       62.4,
+      null,
       null,
       null,
       null,
@@ -4830,6 +4862,7 @@
       21.74,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4849,6 +4882,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4858,6 +4892,7 @@
      "maker": "Phison",
      "p": [
       16.9,
+      null,
       null,
       null,
       null,
@@ -4887,6 +4922,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4901,6 +4937,7 @@
       39.2,
       null,
       39.2,
+      null,
       null,
       null,
       null,
@@ -4925,6 +4962,7 @@
       39.86,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4942,6 +4980,7 @@
       null,
       null,
       74.9,
+      null,
       null,
       null,
       null
@@ -4963,6 +5002,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -4972,6 +5012,7 @@
      "maker": "Phison",
      "p": [
       24.5,
+      null,
       null,
       null,
       null,
@@ -5001,6 +5042,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -5015,6 +5057,7 @@
       61.9,
       null,
       61.9,
+      null,
       null,
       null,
       null,
@@ -5039,6 +5082,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -5058,6 +5102,7 @@
       null,
       null,
       null,
+      null,
       null
      ]
     },
@@ -5074,6 +5119,7 @@
       null,
       null,
       47.06,
+      null,
       null,
       null,
       null,
