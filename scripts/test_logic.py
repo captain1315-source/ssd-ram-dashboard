@@ -362,6 +362,7 @@ def test_maker_rows_use_latest_snapshot_not_after_base_month():
 def test_prices_are_fetched_once_a_day_after_4pm():
     at = lambda h: datetime(2026, 10, 5, h, 10)
     assert publish.fetch_due(at(15), "2026-10-04") is None           # 오후 4시 전에는 받지 않는다
+    assert publish.fetch_due(datetime(2026, 10, 5, 16, 0), "2026-10-04") is None   # 4시 정각 실행은 건너뛰고 4시 10분부터
     assert publish.fetch_due(at(16), "2026-10-04") == "2026-10-05"   # 4시 이후 첫 실행
     assert publish.fetch_due(at(17), "2026-10-05") is None           # 그날은 다시 받지 않는다
     assert publish.fetch_due(at(17), "2026-10-04") == "2026-10-05"   # 4시 실행을 놓쳤으면 다음 실행에서

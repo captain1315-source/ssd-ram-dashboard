@@ -1,12 +1,12 @@
 """
 자동 갱신: 시세 수집 → 대시보드 데이터 변환 → 바뀐 것이 있으면 GitHub에 올린다.
-Windows 작업 스케줄러가 매시간 pythonw로 실행한다 (창이 뜨지 않는다).
+Windows 작업 스케줄러가 10분마다 pythonw로 실행한다 (창이 뜨지 않는다).
 
   pythonw scripts/publish.py          평소 실행 (작업 스케줄러)
   python  scripts/publish.py --now    지금 실행하고 결과를 화면에도 보여준다 (시세는 받을 차례일 때만)
   python  scripts/publish.py --fetch   위와 같되 시세도 지금 받는다. 오후 4시 전에 쓰면 그 시각 값이 그날 값으로 남는다
 
-시세 수집은 하루 한 번, 오후 4시 이후 첫 실행에서 한다. 재고·입고·견적 자료는 매시간 다시 읽는다.
+시세 수집은 하루 한 번, 오후 4시 10분 이후 첫 실행에서 한다. 재고·입고·견적 자료는 10분마다 다시 읽는다.
 
 기록은 logs/publish.log 에 남는다. 실패해도 다음 실행에서 다시 시도한다.
 """
@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "logs" / "publish.log"
 LOG_KEEP = 600                      # 남겨 둘 줄 수
-FETCH_AFTER_HOUR = 16               # 시세 수집은 하루 한 번, 오후 4시 이후 첫 실행에서
+FETCH_AFTER = (16, 10)              # 시세 수집은 하루 한 번, 오후 4시 10분 이후 첫 실행에서 (그 전에는 14:40 세션 값이 아직 없을 수 있다)
 FETCH_MARK = ROOT / "logs" / "last_fetch.txt"   # 마지막으로 수집한 날짜
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
@@ -50,10 +50,10 @@ def captured(fn):
 def fetch_due(now, fetched):
     """시세를 받을 차례면 수집 표시로 남길 날짜를, 아니면 None을 돌려준다. fetched: 마지막 수집 표시(YYYY-MM-DD)
 
-    오후 4시 이후 첫 실행에서 하루 한 번 받는다. 전날 수집을 놓쳤으면(PC가 꺼져 있던 날)
+    오후 4시 10분 이후 첫 실행에서 하루 한 번 받는다. 전날 수집을 놓쳤으면(PC가 꺼져 있던 날)
     다음 날 오전 첫 실행에서 한 번 받아 전날 마감값으로 채운다.
     """
-    if now.hour >= FETCH_AFTER_HOUR:
+    if (now.hour, now.minute) >= FETCH_AFTER:
         today = f"{now:%Y-%m-%d}"
         return today if fetched < today else None
     yesterday = f"{now - timedelta(days=1):%Y-%m-%d}"
