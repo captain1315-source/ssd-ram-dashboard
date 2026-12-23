@@ -5509,30 +5509,26 @@
   "issues": []
  },
  "market": {
-  "updated": "2026-12-16",
-  "week": "2026년 12월 3주차",
-  "headline": "NAND 512Gb 웨이퍼 현물이 12/7 주에 **-20.46%** 떨어진 **$10.07**이 됐고, 11월 NAND 계약가는 23개월 만에 처음 내렸다. DDR4 eTT도 12/15 **$4.68**로 11/27보다 11.9% 낮아 하락이 이어지고 있다.",
+  "updated": "2026-12-23",
+  "week": "2026년 12월 4주차",
+  "headline": "NAND 512Gb 웨이퍼 현물은 12/14 주 **-6.89%**(**$9.375**)로 낙폭이 줄었고 TrendForce는 급락이 되풀이될 가능성이 낮다고 봤다. DDR4 eTT는 12/22 **$4.35**로 1주 새 7.1% 더 내렸다.",
   "sections": [
    {
     "title": "NAND Flash (SSD)",
     "items": [
      {
       "kind": "현물가",
-      "text": "512Gb TLC 웨이퍼는 11/30 주 **-8.18%**($12.66), 12/7 주 **-20.46%**(**$10.07**)로 2주 연속 크게 떨어졌다. 3월 고점($23.00)보다 56% 낮다. 트레이더의 자금 압박과 모듈·유통 업체의 재고 처분이 원인이며, TrendForce는 단기간에 안정되기 어렵다고 봤다.",
+      "text": "512Gb TLC 웨이퍼는 12/14 주 **-6.89%**로 **$9.375**가 됐다. 전주(-20.46%)보다 낙폭이 크게 줄었다. 수요 부진과 과잉 재고는 그대로지만 일부 판매자가 추가 인하를 거부하기 시작했고, TrendForce는 더 내리더라도 낙폭이 최근 몇 주보다 훨씬 작을 것으로 봤다. 12/21 주 가격은 아직 확인하지 못했다.",
       "sources": [
        {
-        "label": "TrendForce 2026-12-02",
-        "url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
-       },
-       {
-        "label": "TrendForce 2026-12-09",
-        "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/"
+        "label": "TrendForce 2026-12-16",
+        "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
        }
       ]
      },
      {
       "kind": "계약가",
-      "text": "11월 NAND 128Gb MLC 고정거래가는 **$28.2(-8.0%)**로 23개월 만에 하락으로 돌아섰다. TrendForce는 1Q27 NAND 계약가를 **0~5% 하락**으로 전망하고, 2Q27부터는 모든 제품군이 하락 국면에 들어간다고 봤다.",
+      "text": "새 발표는 없다. 11월 NAND 128Gb MLC 고정거래가는 **$28.2(-8.0%)**로 23개월 만에 하락으로 돌아섰고, TrendForce의 1Q27 NAND 계약가 전망은 **0~5% 하락**이다. 2Q27부터는 모든 제품군이 하락 국면에 들어간다고 봤다.",
       "sources": [
        {
         "label": "MBC 2026-11-30 (DRAMeXchange)",
@@ -5546,7 +5542,7 @@
      },
      {
       "kind": "구조",
-      "text": "2027년 NAND 공급은 25~30% 늘고, 중국 클라우드 업체의 기업용 SSD 주문 감소가 북미 증가분을 상쇄해 공급 과잉이 예상된다.",
+      "text": "2027년 NAND 공급은 25~30% 늘고, 중국 클라우드 업체의 기업용 SSD 주문 감소가 북미 증가분을 상쇄해 공급 과잉이 예상된다. 지난주와 같은 전망이다.",
       "sources": [
        {
         "label": "TrendForce 2026-11-19",
@@ -5561,32 +5557,44 @@
     "items": [
      {
       "kind": "현물가",
-      "text": "DDR4 정품 칩(1Gx8 3200)은 12/1 **$42.06(-2.66%)**, 12/8 **$40.80(-1.85%)**로 내렸다. 연말 재고 조사와 소비자 수요 부진으로 재고를 늘릴 이유가 없다는 분위기이며, 재볼(reball) 칩·DDR4·RDIMM의 낙폭이 DDR5보다 크다. 당사 기준인 eTT는 12/15 **$4.68**로 11/27($5.31)보다 11.9% 낮다.",
+      "text": "DDR4 정품 칩(1Gx8 3200)은 12/15 **$40.14(주간 -1.36%)**, 12/22 **$38.56**으로 내렸다. 12/15까지 7주 연속 하락이며, PC·스마트폰 업체의 생산·탑재량 축소와 유통업체의 연말 재고 조정이 원인으로 꼽혔다. 당사 기준인 eTT는 12/22 **$4.35**로 12/15($4.68)보다 7.1% 낮고, 하락 속도가 줄지 않았다.",
       "sources": [
        {
-        "label": "TrendForce 2026-12-02",
-        "url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
+        "label": "TrendForce 2026-12-16",
+        "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
        },
        {
-        "label": "TrendForce 2026-12-09",
-        "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/"
+        "label": "뉴데일리 2026-12-16",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650371.html"
+       },
+       {
+        "label": "TrendForce 현물가 표 2026-12-22",
+        "url": "https://www.trendforce.com/price/dram/dram_spot"
        }
       ]
      },
      {
       "kind": "계약가",
-      "text": "11월 DDR4 8Gb 고정거래가는 **$28(+1.8%)**로 8개월 연속 올랐지만, 앞서 4~25%이던 월 상승률이 2% 아래로 꺾였다. 정품 현물가(12/8 $40.80)는 아직 고정거래가의 1.46배다. PC 업체가 저사양 칩을 늘리고 구매량을 줄이는 것이 원인으로 꼽혔다.",
+      "text": "12월 고정거래가는 아직 발표되지 않았다. 11월 DDR4 8Gb는 **$28(+1.8%)**로 8개월 연속 올랐지만 상승률은 크게 줄었다. 정품 현물가(12/22 $38.56)는 고정거래가의 1.38배로, 지난주 1.46배에서 좁혀졌다.",
       "sources": [
        {
         "label": "MBC 2026-11-30 (DRAMeXchange)",
         "url": "https://imnews.imbc.com/news/2026/econo/article/6869778_36932.html"
+       },
+       {
+        "label": "TrendForce 현물가 표 2026-12-22",
+        "url": "https://www.trendforce.com/price/dram/dram_spot"
        }
       ]
      },
      {
       "kind": "구조",
-      "text": "범용 D램 1Q27 계약가 전망은 11/27 **+3~8%**로 낮아진 상태이며 이번 주 새 전망은 나오지 않았다. 삼성·SK하이닉스의 2027년 DDR4 생산계획은 아직 확인하지 못했다.",
+      "text": "TrendForce는 12/17 스마트폰 보고서에서 D램 가격 상승이 2027년 상반기까지 이어질 수 있다고 봤다. 범용 D램 1Q27 계약가 전망은 11/27의 **+3~8%** 이후 새로 나온 것이 없다. 삼성·SK하이닉스의 2027년 DDR4 생산계획은 최신 발표를 확인하지 못했다.",
       "sources": [
+       {
+        "label": "TrendForce 2026-12-17",
+        "url": "https://www.trendforce.com/presscenter/news/20261217-13359.html"
+       },
        {
         "label": "TrendForce 2026-11-27",
         "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
@@ -5597,10 +5605,11 @@
    }
   ],
   "implications": [
-   "**DDR4 4GB(가장 급함, 지난주와 같음)**: 커널앤코어 국내용이 **2월 말 44개 부족**하고 아직 발주 잔량이 없다. 지난주 정한 발주 기한 **12/21**까지 5일 남았으므로 이번 주 안에 발주한다. 시세가 내리는 중이니 9월 입고가 $30.0보다 낮은 단가를 요구한다.",
-   "**DDR4 단가 협상 근거가 커졌다.** eTT 8개 값은 12/15 **$37.44**로 10월 8GB 입고가 $44.5보다 $7.06 낮다(지난주 $42.48 기준으로는 $2.02 차이). 다만 eTT는 8/24~9/30에 39% 반등한 적이 있어, 부족 물량 이상을 미리 사 두지는 않는다.",
-   "**SSD M.2 256GB**: 3월 말 58개 부족(발주 필요). 12월 소요가 없어 1~2월 연기분이면 **12/21**, 취소분이면 **1/18**까지 최소 수량만 발주한다. 512Gb 웨이퍼가 12/7 $10.07로 내려(256GB = 다이 4개, $40.28) 8월 입고가 $74.9보다 확실히 낮은 단가를 요구할 근거가 생겼다.",
-   "**SSD 2.5\"·M.2 128GB, DDR4 8GB**: 품목 합계로 5월 말까지 부족이 없어 발주를 보류한다. NAND 계약가가 1Q27에도 내릴 전망이라 기다리는 쪽이 유리하다. Transcend 2.5\"가 5월에 소진되므로 3월에 YCR향 수요를 다시 확인하는 일정은 그대로다."
+   "**DDR4 4GB(위험, 즉시 발주)**: 커널앤코어 국내용의 부족 시점이 지난주 2월 말에서 **1월 말(39개 부족)**로 한 달 당겨졌다. 발주 기한 12/21이 지났지만 12/23 자료에도 발주 잔량이 없다. 3월 말까지 부족한 478개를 덮는 **500개**를 바로 발주하고, 1월 안에 입고되는지 납기부터 확인한다. 늦어지면 1월 말 647개가 남는 해외용 Tammuz를 국내에 쓸 수 있는지 검토한다.",
+   "**DDR4 4GB 단가**: 11월 견적(커널앤코어 $29.0, Tammuz $27.5) 이후 eTT가 11/27 $5.31에서 12/22 $4.35로 18.1% 내렸으므로 다시 견적을 받아 더 낮은 단가를 요구한다. 다만 납기가 우선이라 가격 협상 때문에 발주를 미루지 않는다.",
+   "**DDR4 8GB(정상, 발주 보류)**: 5월 말에도 1,864개가 남는다. eTT 8개 값은 12/22 **$34.80**으로 10월 입고가 $44.5보다 $9.70 낮아, 차이가 지난주 $7.06에서 더 벌어졌다. eTT가 7월 저점($4.11)에 가까워졌으니 저점을 지키는지 보고 다음 구매 시점을 정한다.",
+   "**SSD M.2 256GB(발주 필요)**: 3월 말 58개 부족은 그대로다. 1~2월로 미뤄진 소요라면 기한 12/21이 지났으므로 연기인지 취소인지 이번 주에 확인하고, 취소라면 **1/18**까지 최소 수량만 발주한다. 웨이퍼 값은 다이 4개 기준 $37.50으로 8월 입고가 $74.9의 절반이라 단가 인하를 요구할 근거가 된다.",
+   "**SSD 2.5\"·M.2 128GB(발주 보류)**: 품목 합계로 5월 말까지 부족이 없다. NAND 현물 낙폭은 줄었지만 1Q27 계약가도 하락 전망이라 서둘러 살 이유가 없다. M.2 128GB는 5월 말 121개만 남으므로 월별로 소요를 확인하고, Transcend 2.5\"는 5월에 소진되므로 3월에 YCR향 수요를 다시 확인한다."
   ],
   "item_notes": {}
  },
